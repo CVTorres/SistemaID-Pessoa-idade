@@ -1,0 +1,14 @@
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\bin\Debug\net8.0\gerenciamentodepessoas.exe
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\bin\Debug\net8.0\gerenciamentodepessoas.deps.json
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\bin\Debug\net8.0\gerenciamentodepessoas.runtimeconfig.json
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\bin\Debug\net8.0\gerenciamentodepessoas.dll
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\bin\Debug\net8.0\gerenciamentodepessoas.pdb
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.AssemblyInfoInputs.cache
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.AssemblyInfo.cs
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.csproj.CoreCompileInputs.cache
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.dll
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\refint\gerenciamentodepessoas.dll
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.pdb
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.genruntimeconfig.cache
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\ref\gerenciamentodepessoas.dll
