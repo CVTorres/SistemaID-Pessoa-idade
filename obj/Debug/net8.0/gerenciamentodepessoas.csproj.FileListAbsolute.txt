@@ -12,3 +12,4 @@ C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\refint\geren
 C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.pdb
 C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.genruntimeconfig.cache
 C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\ref\gerenciamentodepessoas.dll
+C:\Users\t\Documents\GitHub\gerenciamentodepessoas\obj\Debug\net8.0\gerenciamentodepessoas.sourcelink.json
